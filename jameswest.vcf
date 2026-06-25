@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:JWest;James;;;
+FN:James West
+TITLE:Realtor®
+ORG:Keller Williams Southern Arizona
+TEL;TYPE=CELL:(520) 728-2347
+EMAIL;TYPE=INTERNET:jamesmwest@kw.com
+URL:https://jameswestrealtor.com
+ADR;TYPE=WORK:;;185 S Moorman Ave;Sierra Vista;AZ;85635;USA
+NOTE:Keller Williams Southern Arizona – Sierra Vista
+END:VCARD
